@@ -1,0 +1,38 @@
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Sreehari Anil"
+SPDX-License-Identifier = "AGPL-3.0-only"
+
+[[annotations]]
+# Vendored Wycheproof test vectors and license (https://github.com/C2SP/wycheproof).
+path = [
+    "tests/vectors/LICENSE",
+    "tests/vectors/aes_gcm_test.json",
+    "tests/vectors/chacha20_poly1305_test.json",
+    "tests/vectors/ed25519_test.json",
+    "tests/vectors/x25519_test.json",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "Google LLC and C2SP/wycheproof contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+# Vendored NIST CAVP test vectors mirrored from pyca/cryptography and their license texts.
+path = [
+    "tests/vectors/SHA256LongMsg.rsp",
+    "tests/vectors/SHA256ShortMsg.rsp",
+    "tests/vectors/SHA512LongMsg.rsp",
+    "tests/vectors/SHA512ShortMsg.rsp",
+    "tests/vectors/gcmDecrypt128.rsp.gz",
+    "tests/vectors/gcmEncryptExtIV128.rsp.gz",
+    "tests/vectors/nist-LICENSE",
+    "tests/vectors/nist-LICENSE.APACHE",
+    "tests/vectors/nist-LICENSE.BSD",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "Individual contributors (pyca/cryptography)"
+SPDX-License-Identifier = "Apache-2.0 OR BSD-3-Clause"
+
